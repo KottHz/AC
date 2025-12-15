@@ -1,0 +1,6 @@
+﻿  main.c
+  Gerando código
+  Previous IPDB not found, fall back to full compilation.
+  All 20 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finalizada a geração de código
+  usermode.vcxproj -> C:\Users\Luizr\Music\AC\x64\Release\usermode.exe

@@ -1,0 +1,7 @@
+﻿  Building 'driver' with toolset 'WindowsKernelModeDriver10.0' and the 'Desktop' target platform.
+  driver.c
+  driver.vcxproj -> C:\Users\Luizr\Music\AC\x64\Debug\driver.sys
+  Inf2Cat task was skipped as there were no inf files to process
+  
+  DrvCat task was skipped as there was no catalog file to process
+  
